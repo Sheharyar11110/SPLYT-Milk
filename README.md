@@ -64,7 +64,7 @@ It’s more than just a site—it’s an **Awwwards-style web experience**, blen
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/Itssanthoshhere/Chug-SPYLT.git
+git clone https://github.com/Sheharyar11110/Chug-SPYLT.git
 cd Chug-SPYLT
 
 # 2. Install dependencies
@@ -80,20 +80,7 @@ yarn dev
 
 ---
 
-## 🔗 Assets
 
-* 🎨 Design Inspiration → [SPYLT Official](https://www.spylt.com/)
-* 🛠️ Animations → [GSAP Docs](https://gsap.com/docs/)
-* 💻 Deployment → [Vercel](https://vercel.com/)
-
----
-
-## 🌐 Community
-
-👤 **Santhosh VS**
-
-* GitHub: [Itssanthoshhere](https://github.com/Itssanthoshhere)
-* LinkedIn: [Santhosh VS](https://www.linkedin.com/in/thesanthoshvs/)
 
 ---
 
